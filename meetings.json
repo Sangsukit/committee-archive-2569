@@ -15,7 +15,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ns45AF_6GpLDhZy0kZk"
    }
   ],
-  "media": {},
+  "media": {
+   "videos": [
+    {
+     "src": "media/v39.mp4",
+     "poster": "img/poster39.jpg",
+     "vtt": "media/v39.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:38",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "39p",
+     "size": 4573375
+    }
+   ],
+   "video": {
+    "src": "media/v39.mp4",
+    "poster": "img/poster39.jpg",
+    "vtt": "media/v39.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:38",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "39p",
+    "size": 4573375
+   }
+  },
   "chair": "นายธวัช สุระบาล",
   "chair_role": "ประธานคณะกรรมาธิการ",
   "headline": "รับรองบันทึกครั้งที่ 38 ผลงานคณะอนุฯ และเรื่องร้องเรียนจากประชาชน",
