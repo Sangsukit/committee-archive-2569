@@ -15,7 +15,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ODYhNNvFusGGJM0oSL4"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "media/sub-central-v33pre.mp4",
+    "poster": "img/poster-sub-central-33pre.jpg",
+    "vtt": "media/sub-central-v33pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:59",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "central-33p",
+    "size": 5290892
+   },
+   "videos": [
+    {
+     "src": "media/sub-central-v33pre.mp4",
+     "poster": "img/poster-sub-central-33pre.jpg",
+     "vtt": "media/sub-central-v33pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:59",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "central-33p",
+     "size": 5290892
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "ผังเมืองเฉพาะกับการอนุรักษ์เมือง (ร่างรายงานการศึกษา)",
