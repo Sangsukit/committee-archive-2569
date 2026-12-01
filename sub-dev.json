@@ -95,17 +95,28 @@
   ],
   "media": {
    "video": {
-    "src": "media/sub-dev-v17pre.mp4",
-    "poster": "img/poster-sub-dev-17pre.jpg",
-    "vtt": "media/sub-dev-v17pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:55",
+    "src": "media/sub-dev-v17.mp4",
+    "poster": "img/poster-sub-dev-17.jpg",
+    "vtt": "media/sub-dev-v17.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:44",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "dev-17p",
-    "size": 7508046
+    "ck": "dev-17",
+    "size": 7067445
    },
    "videos": [
+    {
+     "src": "media/sub-dev-v17.mp4",
+     "poster": "img/poster-sub-dev-17.jpg",
+     "vtt": "media/sub-dev-v17.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:44",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "dev-17",
+     "size": 7067445
+    },
     {
      "src": "media/sub-dev-v17pre.mp4",
      "poster": "img/poster-sub-dev-17pre.jpg",
@@ -170,17 +181,28 @@
   ],
   "media": {
    "video": {
-    "src": "media/sub-dev-v16pre.mp4",
-    "poster": "img/poster-sub-dev-16pre.jpg",
-    "vtt": "media/sub-dev-v16pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:19",
+    "src": "media/sub-dev-v16.mp4",
+    "poster": "img/poster-sub-dev-16.jpg",
+    "vtt": "media/sub-dev-v16.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "3:11",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "dev-16p",
-    "size": 5373733
+    "ck": "dev-16",
+    "size": 8244176
    },
    "videos": [
+    {
+     "src": "media/sub-dev-v16.mp4",
+     "poster": "img/poster-sub-dev-16.jpg",
+     "vtt": "media/sub-dev-v16.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "3:11",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "dev-16",
+     "size": 8244176
+    },
     {
      "src": "media/sub-dev-v16pre.mp4",
      "poster": "img/poster-sub-dev-16pre.jpg",
