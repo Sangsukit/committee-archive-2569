@@ -1,5 +1,67 @@
 [
  {
+  "n": 40,
+  "date": "2026-12-17",
+  "time": "09.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 326 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Z2pZlNyh1N_v7P2gWL1MWFi-SCXoN3Upy-lNUsyO7pPAMtkJMQ3e3LqX47yvhnwNfIDFDAhQFLpfAjbFvORjJB6ENsAPlC2ejtCmaJoE3qx4eLRlO8WJe07K-Ti6rUeFG3mcb98Y3eqIv4VqFKqheqjBywvzg7ipdTWcJA==&ref=11315880",
+    "size": 174586
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=fRSaHbNToEP6qp3EB9o"
+   }
+  ],
+  "media": {},
+  "chair": "นายธวัช สุระบาล",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "headline": "รับรองบันทึกครั้งที่ 39 ผลงานคณะอนุฯ และเรื่องร้องเรียนจากประชาชน",
+  "summary": "การประชุมครั้งถัดไปวันพฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 09.30 น. ห้อง CA 326 ชั้น 3 ตามหนังสือนัดประชุม มีวาระรับรองบันทึกการประชุมครั้งที่ 39/2569 พิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ เรื่องที่ประธานวุฒิสภาหรือคณะกรรมาธิการอื่นส่งมา รวมถึงเรื่องร้องเรียนของประชาชน และเรื่องในหน้าที่และอำนาจ สรุปผลจะเพิ่มหลังการประชุม",
+  "items": [
+   [
+    "เรื่องที่ประธานจะแจ้งต่อที่ประชุม (ถ้ามี)",
+    "วาระ 1",
+    "other"
+   ],
+   [
+    "รับรองบันทึกการประชุม ครั้งที่ 39/2569 วันพฤหัสบดีที่ 3 ธ.ค. 2569",
+    "วาระ 2",
+    "other"
+   ],
+   [
+    "พิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ",
+    "วาระ 3.1",
+    "sub"
+   ],
+   [
+    "เรื่องที่ประธานวุฒิสภา กมธ.วิสามัญกิจการวุฒิสภา กมธ.สามัญ หรือเรื่องร้องเรียนของประชาชนที่ส่งมา",
+    "วาระ 3.2",
+    "complaint"
+   ],
+   [
+    "เรื่องที่อยู่ในหน้าที่และอำนาจของคณะกรรมาธิการ / กำหนดวันประชุมครั้งต่อไป",
+    "วาระ 3.3 และ 4",
+    "other"
+   ]
+  ],
+  "tags": [
+   "วาระการประชุม"
+  ],
+  "places": [
+   "กรุงเทพมหานคร"
+  ],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 326 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 39,
   "date": "2026-12-03",
   "time": "09.30",
@@ -101,6 +163,11 @@
     "k": "summary",
     "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=q8yR9mH3xwipogb2C_Yk1GnvWZZB4eVCf8v_n1JTGz-nWX5k1PKamg2Ttr4J-PWk10Bp57cjvffpwRYJAANMLHq3P8YDb_cwcxj3Coo6bD3SQ6EyvpTqj7vj_uY0sTg-GieVjfCuEMM4NyKIm5gPC2AA908-yH6x0-B0cg==&ref=11273800",
     "size": 3298278
+   },
+   {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=r06dnm74knHQZKH-wzw4OLLyEgovrYH0609LmFYaxWAFuV2T5Dt-Vi-_dnBRzpLUrAuvgXDZsEBbzIFdliiiTSiYlc63c4opuRmac3v-0kIcmFqPguVIP9jmM2UWik96Jj1NV6T0FXBRTvC0HY6PD5tEtKyIcAtmsGaGuw==&ref=11324359",
+    "size": 1822703
    },
    {
     "k": "agenda",
